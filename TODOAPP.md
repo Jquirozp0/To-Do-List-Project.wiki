@@ -7,3 +7,5 @@ La aplicación permitirá a los usuarios crear, organizar y priorizar sus tareas
 Además del progreso del personaje, la aplicación incluye un sistema de logros que recompensa a los usuarios por su consistencia y esfuerzo. Estos logros pueden tomar la forma de medallas, trofeos o insignias que reflejan diferentes niveles de desempeño y compromiso. Los logros están diseñados para mantener a los usuarios comprometidos y motivados, alentándolos a cumplir sus metas diarias de manera constante.
 
 El proyecto busca no solo mejorar la productividad personal al facilitar la gestión eficiente de las tareas, sino también transformar la percepción del cumplimiento de responsabilidades diarias en una experiencia lúdica y entretenida. Al convertir las tareas en desafíos y recompensas, la aplicación promueve un enfoque más positivo y proactivo hacia la organización personal, aumentando la satisfacción y el sentido de logro en la vida cotidiana.
+
+## Requerimientos 
